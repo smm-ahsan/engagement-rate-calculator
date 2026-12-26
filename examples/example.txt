@@ -1,0 +1,14 @@
+Example: Instagram engagement rate by followers and by reach
+
+Command:
+python3 engagement_rate_calculator.py --followers 10000 --likes 350 --comments 42 --shares 18 --saves 65 --reach 8200 --platform Instagram
+
+Output:
+Platform: Instagram
+Followers: 10000
+Total engagements: 475
+Engagement rate by followers: 4.75%
+Reach: 8200
+Engagement rate by reach: 5.79%
+Rating (by followers): good
+Note: benchmarks vary by platform, niche and account size.
